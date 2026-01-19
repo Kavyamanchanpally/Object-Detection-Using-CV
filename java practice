@@ -1,0 +1,13 @@
+class PalindromeCheck{
+    public class static void main(string args[]){
+        Scanner sc=new scanner(System.in);
+        int a=sc.nextInt();
+        if(palindrome(str)){
+            System.out.println("str is palindrome");
+
+        }
+        else
+        System.out.println("string isnot");
+        
+    }
+}
